@@ -1,0 +1,1 @@
+# moa-figure-kuji
